@@ -1,0 +1,133 @@
+.instant-swap-widget {
+  width: 100%;
+  max-width: 480px;
+  padding: 32px;
+  background: #F5F5F5;
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.widget-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0 0 28px 0;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.swap-section {
+  margin-bottom: 28px;
+  padding: 24px;
+  background: #FFFFFF;
+  border: 1px solid #E8E8E8;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+  position: relative;
+}
+
+.swap-label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin-bottom: 8px;
+  font-family: 'Inter', sans-serif;
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  z-index: 5;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.swap-direction-container {
+  display: flex;
+  justify-content: center;
+  margin: 24px 0;
+  position: relative;
+  z-index: 10;
+}
+
+.continue-button {
+  width: 100%;
+  padding: 18px 24px;
+  background: #6A1B9A;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 28px;
+  box-shadow: 0 4px 16px rgba(106, 27, 154, 0.2);
+}
+
+.continue-button:hover:not(:disabled) {
+  background: #5E35B1;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(106, 27, 154, 0.3);
+}
+
+.continue-button:disabled {
+  background: #D1D5DB;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.continue-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .instant-swap-widget {
+    margin: 16px;
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  .widget-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .swap-section {
+    padding: 16px;
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .instant-swap-widget {
+    margin: 12px;
+    padding: 16px;
+    border-radius: 8px;
+  }
+  
+  .widget-title {
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+  
+  .swap-section {
+    padding: 14px;
+    margin-bottom: 16px;
+  }
+  
+  .swap-label {
+    font-size: 15px;
+    margin-bottom: 6px;
+  }
+  
+  .continue-button {
+    padding: 14px 20px;
+    font-size: 15px;
+    margin-top: 20px;
+  }
+}

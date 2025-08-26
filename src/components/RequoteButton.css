@@ -1,0 +1,74 @@
+.requote-button {
+  width: 100%;
+  padding: 16px 24px;
+  background: #6A1B9A;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(106, 27, 154, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.requote-button:hover {
+  background: #7B1FA2;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(106, 27, 154, 0.4);
+}
+
+.requote-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(106, 27, 154, 0.3);
+}
+
+.requote-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(106, 27, 154, 0.3);
+}
+
+.requote-button:disabled {
+  background: #B39DDB;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: 0 2px 8px rgba(179, 157, 219, 0.3);
+}
+
+.requote-button.loading {
+  background: #7B1FA2;
+  cursor: wait;
+}
+
+.button-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid #FFFFFF;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .requote-button {
+    padding: 14px 20px;
+    font-size: 15px;
+  }
+}
+

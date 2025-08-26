@@ -1,0 +1,55 @@
+.percentage-buttons {
+  display: flex;
+  gap: 12px;
+  margin: 24px 0;
+  justify-content: center;
+}
+
+.percentage-button {
+  padding: 12px 20px;
+  background: #F8F8F8;
+  border: 1px solid #E8E8E8;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #666666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 60px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.percentage-button:hover {
+  background: #F0F0F0;
+  border-color: #D0D0D0;
+  color: #333333;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.percentage-button:active {
+  background: #E8E8E8;
+  transform: translateY(0);
+}
+
+.percentage-button:focus {
+  outline: none;
+  border-color: #6A1B9A;
+  box-shadow: 0 0 0 2px rgba(106, 27, 154, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .percentage-buttons {
+    gap: 8px;
+    margin: 16px 0;
+  }
+  
+  .percentage-button {
+    padding: 8px 14px;
+    font-size: 12px;
+    min-width: 45px;
+  }
+}
